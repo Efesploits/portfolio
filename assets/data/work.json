@@ -1,9 +1,22 @@
 {
-  "syncedAt": "2026-12-26T01:10:03.178Z",
+  "syncedAt": "2026-12-26T09:56:00.128Z",
   "channel": "1503846603969138688",
   "mode": "link",
-  "count": 18,
+  "count": 19,
   "items": [
+    {
+      "id": "1586202679586332862-0",
+      "type": "r6",
+      "title": "R6 Animation — 26 Dec 2026",
+      "desc": "",
+      "tags": [],
+      "duration": "",
+      "featured": false,
+      "poster": "",
+      "src": "https://cdn.discordapp.com/attachments/1190354245103407185/1585963467859562577/12252.mp4?ex=6b303bd4&is=6b2eea54&hm=dc7caf5fc2d73861c07a5957cf360f700c2442c235d936b5ccfb8b77a84b1a17&",
+      "postedAt": "2026-12-26T02:03:09.034000+00:00",
+      "source": "discord"
+    },
     {
       "id": "1585161419697954846-0",
       "type": "r6",
@@ -13,7 +26,7 @@
       "duration": "",
       "featured": false,
       "poster": "",
-      "src": "https://cdn.discordapp.com/attachments/1584436689437458593/1585138391547388065/1223.mp4?ex=6b2fde6a&is=6b2e8cea&hm=e48e1584d417dbb2f55f80db9c264889004d70852459310f50203c00e7bbb5f8&",
+      "src": "https://cdn.discordapp.com/attachments/1584436689437458593/1585138391547388065/1223.mp4?ex=6b30872a&is=6b2f35aa&hm=6f21d5594ad3cb19462af51dbc3d9e63492714ae2d722957fda8d6738452e3b7&",
       "postedAt": "2026-12-23T05:05:33.331000+00:00",
       "source": "discord"
     },
@@ -39,7 +52,7 @@
       "duration": "",
       "featured": false,
       "poster": "",
-      "src": "https://cdn.discordapp.com/attachments/1503846603969138688/1565900138000416951/Comp_1_1.mp4?ex=6b2fc0e5&is=6b2e6f65&hm=d3ed794dad2badbd3b90798824189713d96ce5e4c1d1a9fef4f83f8fae4f2fd1&",
+      "src": "https://cdn.discordapp.com/attachments/1503846603969138688/1565900138000416951/Comp_1_1.mp4?ex=6b3069a5&is=6b2f1825&hm=b8247132524fc496e6e3053b9b173d50cd2dd427446d7e1cfe54ef8a8f655819&",
       "postedAt": "2026-10-31T01:28:06.050000+00:00",
       "source": "discord"
     },
@@ -52,7 +65,7 @@
       "duration": "",
       "featured": false,
       "poster": "",
-      "src": "https://cdn.discordapp.com/attachments/1190354245103407185/1565768365845516388/2026-10-30_19-37-47.mp4?ex=6b2feeec&is=6b2e9d6c&hm=1059480e49d90f453edf1dc6487c0b61472c59bea6e38a763fcd85ee0260d656&",
+      "src": "https://cdn.discordapp.com/attachments/1190354245103407185/1565768365845516388/2026-10-30_19-37-47.mp4?ex=6b3097ac&is=6b2f462c&hm=de6f2158cbb460ee9af2e0c4ea4d0e7fc3bf74873960f018bc4adf72ecc2d8f9&",
       "postedAt": "2026-10-30T17:01:08.872000+00:00",
       "source": "discord"
     },
@@ -65,7 +78,7 @@
       "duration": "",
       "featured": false,
       "poster": "",
-      "src": "https://cdn.discordapp.com/attachments/1503846603969138688/1564740790360481803/1027.mp4?ex=6b30266b&is=6b2ed4eb&hm=617661afb4eaaac3f353facf1550d8e6d5e9245dfe35888818eb90647c883d23&",
+      "src": "https://cdn.discordapp.com/attachments/1503846603969138688/1564740790360481803/1027.mp4?ex=6b30cf2b&is=6b2f7dab&hm=9229ab68b6348d64d1d7fa5a0ca95abf6bb661cdef3e0a5d441c36a0898c0632&",
       "postedAt": "2026-10-27T20:41:16.167000+00:00",
       "source": "discord"
     },
@@ -117,7 +130,7 @@
       "duration": "",
       "featured": false,
       "poster": "",
-      "src": "https://cdn.discordapp.com/attachments/1503846603969138688/1528935795761741956/Desktop_2026.07.21_-_04.24.02.04.mp4?ex=6b2fc02b&is=6b2e6eab&hm=efefd9832790e6b14126a79730b85bd70169aaeff48b69e479966f14d8e3a561&",
+      "src": "https://cdn.discordapp.com/attachments/1503846603969138688/1528935795761741956/Desktop_2026.07.21_-_04.24.02.04.mp4?ex=6b3068eb&is=6b2f176b&hm=1e2b1d4004cfb65fb59daed5776f6de3875ffc69b92a87062c9d25eeddc89ec3&",
       "postedAt": "2026-07-21T01:25:00.480000+00:00",
       "source": "discord"
     },
@@ -143,7 +156,7 @@
       "duration": "",
       "featured": false,
       "poster": "",
-      "src": "https://cdn.discordapp.com/attachments/1399121797101649991/1522427587367010497/2026-07-03_05-21-44.mp4?ex=6b2fcdee&is=6b2e7c6e&hm=8618a3b042a610e35770fb4e1613cdfe29f36dc59248e50b8db148d93def31d7&",
+      "src": "https://cdn.discordapp.com/attachments/1399121797101649991/1522427587367010497/2026-07-03_05-21-44.mp4?ex=6b3076ae&is=6b2f252e&hm=6c9244bfbb0de5175f13f54fd44a431ccc78390c5084f12e875f92e30cdf7b62&",
       "postedAt": "2026-07-03T02:26:27.050000+00:00",
       "source": "discord"
     },
@@ -156,7 +169,7 @@
       "duration": "",
       "featured": false,
       "poster": "",
-      "src": "https://cdn.discordapp.com/attachments/1190354245103407185/1522322409578037489/2026-07-02_21-15-06.mp4?ex=6b3014b9&is=6b2ec339&hm=ea7cdf811f9bc1c916c6c31a0f321368139568e4064d6c37fe8ff918ba53cc16&",
+      "src": "https://cdn.discordapp.com/attachments/1190354245103407185/1522322409578037489/2026-07-02_21-15-06.mp4?ex=6b30bd79&is=6b2f6bf9&hm=f060e4857e27e38bee05c6b16be0e927ffc0cdce68e83eb69c44e563f1c9879a&",
       "postedAt": "2026-07-02T19:59:37.090000+00:00",
       "source": "discord"
     },
@@ -169,7 +182,7 @@
       "duration": "",
       "featured": false,
       "poster": "",
-      "src": "https://cdn.discordapp.com/attachments/1518835831735976029/1521201336467591329/0629_1.mp4?ex=6b2ff525&is=6b2ea3a5&hm=bc8476eb04275d5a88b5f162bd3960fd0da47771275c9da210db1ee8221f7709&",
+      "src": "https://cdn.discordapp.com/attachments/1518835831735976029/1521201336467591329/0629_1.mp4?ex=6b309de5&is=6b2f4c65&hm=1ff5ea337f5bd3ec1f1444b354f94525e545f826ad54d08b5686d9be9cfedc79&",
       "postedAt": "2026-06-30T19:58:19.427000+00:00",
       "source": "discord"
     },
@@ -182,7 +195,7 @@
       "duration": "",
       "featured": false,
       "poster": "",
-      "src": "https://media.discordapp.net/attachments/1190354245103407185/1507846263956308008/Roblox_Studio_2026.05.23_-_23.41.16.05.mp4?ex=6b3026c3&is=6b2ed543&hm=e6474fd01509ac8c88b98490e970aa52654fbcd7bab9f1359aac643c3fad98a8&",
+      "src": "https://media.discordapp.net/attachments/1190354245103407185/1507846263956308008/Roblox_Studio_2026.05.23_-_23.41.16.05.mp4?ex=6b30cf83&is=6b2f7e03&hm=59ac3a5b8863b42e148b03a4af982f035f07c9c6e2855aec46fa37c2eb6c7e31&",
       "postedAt": "2026-05-24T10:30:59.224000+00:00",
       "source": "discord"
     },
@@ -195,7 +208,7 @@
       "duration": "",
       "featured": false,
       "poster": "",
-      "src": "https://cdn.discordapp.com/attachments/1190354245103407185/1505988316305293454/2026-05-18_20-38-46.mp4?ex=6b2ffbea&is=6b2eaa6a&hm=037f8a6cb34c7cd2b19b0da94caf29321dca784526f15d0a221776b190b82a26&",
+      "src": "https://cdn.discordapp.com/attachments/1190354245103407185/1505988316305293454/2026-05-18_20-38-46.mp4?ex=6b30a4aa&is=6b2f532a&hm=d03a13dbb874e90c34b2a65e798acb0ffc334cd38d5fe6864bf80ab9cdf78781&",
       "postedAt": "2026-05-18T20:11:25.648000+00:00",
       "source": "discord"
     },
@@ -221,7 +234,7 @@
       "duration": "",
       "featured": false,
       "poster": "",
-      "src": "https://cdn.discordapp.com/attachments/1189220920569634888/1500017173165379584/Roblox_Studio_2026.05.02_-_09.02.24.02.mp4?ex=6b30039b&is=6b2eb21b&hm=4f6fe63ed132909f19d71cc1f2ea7e3befc1a3ae3221e025a2865d07f58c1ae8&",
+      "src": "https://cdn.discordapp.com/attachments/1189220920569634888/1500017173165379584/Roblox_Studio_2026.05.02_-_09.02.24.02.mp4?ex=6b30ac5b&is=6b2f5adb&hm=4f002dfec4c2936f1b5e95d26581bd8530124355a99d833e2018e95744a11629&",
       "postedAt": "2026-05-18T17:48:17.888000+00:00",
       "source": "discord"
     },
